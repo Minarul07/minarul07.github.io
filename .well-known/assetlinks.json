@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.minarul07.repairkhata",
+        "sha256_cert_fingerprints": ["5C:23:05:5C:95:A2:07:F0:90:3A:B0:73:E5:33:C2:1D:D6:35:03:3A:AF:A5:FA:95:9A:79:F4:AC:83:B8:44:D8"]
+      }
+    }]
